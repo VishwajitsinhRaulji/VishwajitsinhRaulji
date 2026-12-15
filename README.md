@@ -78,7 +78,7 @@ A cybersecurity investigation platform focused on network traffic analysis, pack
 I'm always interested in connecting with cybersecurity enthusiasts, developers, and professionals to learn, collaborate, and work on interesting projects.
 
 - 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 📧 Email: YOUR_EMAIL
+- 📧 Email: rauljivvn246@gmail.com
 
 ---
 
